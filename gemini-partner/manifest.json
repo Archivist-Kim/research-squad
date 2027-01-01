@@ -1,0 +1,17 @@
+{
+  "manifest_version": "0.3",
+  "name": "gemini-partner",
+  "display_name": "제미나이 파트너",
+  "version": "1.0.1",
+  "description": "이 컴퓨터에 설치된 agy(Antigravity CLI)로 제미나이의 의견을 묻습니다.",
+  "author": { "name": "Local" },
+  "server": {
+    "type": "node",
+    "entry_point": "index.js",
+    "mcp_config": { "command": "node", "args": ["${__dirname}/index.js"], "env": {} }
+  },
+  "tools": [
+    { "name": "ask_gemini", "description": "제미나이에게 의견을 묻는다" }
+  ],
+  "compatibility": { "platforms": ["win32"] }
+}

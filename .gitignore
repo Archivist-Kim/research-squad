@@ -1,0 +1,8 @@
+.env
+*.log
+node_modules/
+# 논문과 원고는 올리지 않는다
+*.pdf
+*.hwp
+*.hwpx
+*.docx

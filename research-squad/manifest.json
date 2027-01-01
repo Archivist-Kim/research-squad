@@ -1,0 +1,32 @@
+{
+  "manifest_version": "0.3",
+  "name": "research-squad",
+  "display_name": "연구 분대",
+  "version": "1.1.1",
+  "description": "논문 폴더의 파일을 Haiku가 요약하고, Sonnet이 따로 두 번 원문과 대조하고, 필요할 때 제미나이가 교차 검증합니다.",
+  "author": { "name": "Local" },
+  "server": {
+    "type": "node",
+    "entry_point": "index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/index.js"],
+      "env": { "PAPERS_DIR": "${user_config.papers_dir}" }
+    }
+  },
+  "user_config": {
+    "papers_dir": {
+      "type": "directory",
+      "title": "논문 폴더",
+      "description": "분대가 읽을 논문을 넣어 둘 폴더. 이 폴더 밖의 파일은 읽지 않습니다.",
+      "required": true
+    }
+  },
+  "tools": [
+    { "name": "list_papers", "description": "저자, 연도, 제목으로 논문 찾기" },
+    { "name": "summarize_paper", "description": "Haiku가 논문을 요약" },
+    { "name": "verify_claims", "description": "Sonnet이 따로 두 번 원문과 대조" },
+    { "name": "cross_check_gemini", "description": "제미나이가 한 번 교차 검증" }
+  ],
+  "compatibility": { "platforms": ["win32"] }
+}
