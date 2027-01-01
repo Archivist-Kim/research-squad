@@ -56,3 +56,7 @@
 Compress-Archive research-squad\* research-squad.zip
 Move-Item research-squad.zip dist\research-squad.mcpb -Force
 ```
+
+## 라이선스
+
+[MIT](LICENSE)
